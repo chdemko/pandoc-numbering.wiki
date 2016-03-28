@@ -2,7 +2,7 @@ Each paragraph ended by a **numbering-marker** will be numbered. The text preced
 
 Thus the syntax for automatic numbering is:
 
-![Automatic numbering syntax](images/automatic-numbering.png)
+![Automatic numbering syntax](images/automatic-numbering.svg)
 
 where:
 
