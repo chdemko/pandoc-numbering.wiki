@@ -1,6 +1,6 @@
 Each paragraph ended by a **numbering-marker** will be numbered. The text preceding the **numbering-marker** is used as a **category** name. There can be an optional **description** enclosed in parentheses between the **category** and the **numbering-marker**.
 
-Thus the syntax for automatic numbering is:
+Thus the syntax for **automatic-numbering** is:
 
 [[images/automatic-numbering.png]]
 
