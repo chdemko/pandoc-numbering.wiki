@@ -1,0 +1,17 @@
+automatic-numbering ::= category ("(" description ")")? numbering-marker
+
+numbering-marker::= sectioning? "#" tag?
+
+sectioning::= hidden-sectioning visible-sectioning
+
+hidden-sectioning::= "_."*
+
+visible-sectioning::= "#."*
+
+tag::= (prefix ":")? name
+
+prefix::= identifier
+
+name ::= identifier
+
+identifier ::= letter (letter | digit | "-" | "_")*
