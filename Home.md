@@ -20,7 +20,7 @@ Exercise #
 Exercise #
 ~~~
 
-will be rendered by
+will be rendered as
 
 ~~~
 **Exercise 1**
@@ -36,7 +36,7 @@ Exercise (This is the first exercise) #
 Exercise (This is the second exercise) #
 ~~~
 
-will be rendered by
+will be rendered as
 
 ~~~
 **Exercise 1** *(This is the first exercise)*
@@ -83,7 +83,7 @@ Exercise #.#
 Exercise #.#
 ~~~
 
-will be rendered by
+will be rendered as
 
 ~~~
 First section
@@ -119,7 +119,7 @@ Exercise _.#
 Exercise _.#
 ~~~
 
-will be rendered by
+will be rendered as
 
 ~~~
 First section
@@ -252,3 +252,8 @@ Second sub-section
 
 <span id="exercise:2.2.2">**Exercise 2.2**</span>
 ~~~
+
+The optional **tag** part is composed of an optional **prefix** (followed by a `:` character) and of a **name** part:
+
+[[images/tag.png]]
+
