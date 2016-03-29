@@ -104,7 +104,7 @@ Second section
 **Exercise 2.2**
 ~~~
 
-Thus, if you use the **hidden-sectioning** part, the header numbers are not shown:
+If you use the **hidden-sectioning** part, the header numbers are not shown. Thus:
 
 ~~~
 First section
@@ -262,7 +262,7 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
 
 **name** and **prefix** are composed of a letter followed by any number of letter, digit and `-` characters.
 
-* If the optional **tag** is not present, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier and of the full numbering of the paragraph (see preceding example):
+* If the optional **tag** is not present, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier followed by a `:` character and by the full numbering of the paragraph (see preceding example). For the auto-identifier conversion:
    - all accents are removed
    - characters which are not a letter, a digit or a `-` character are replaced by a `-` character
    - all beginning characters which are not a letter are removed
@@ -288,10 +288,10 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
     Subsection
     ----------
 
-    <span id="exercise:_._.myid">**Exercise 1.1**</span>
+    <span id="exercise:myid">**Exercise 1.1**</span>
     ~~~
 
-* If the optional **tag** is composed of a prefix and a name, the identifier of the `span` tag is set using the **tag** value.
+* If the optional **tag** is composed of a **prefix** and a **name**, the identifier of the `span` tag is set using the **tag** value.
 
     ~~~
     Section

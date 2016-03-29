@@ -17,7 +17,7 @@ This is the first exercise. Have also a look at the
 
 Exercise (This is the second exercise) #exercise:second
 
-Use [*theorem #*](#theorem:_.first)
+Use [*theorem #*](#theorem:first)
 
 Example _.#
 
