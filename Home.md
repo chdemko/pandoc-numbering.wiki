@@ -14,7 +14,7 @@ When a new (**category**, **sectioning**) couple is parsed, a new counter is set
 
 Thus:
 
-~~~markdown
+~~~
 Exercise #
 
 Exercise #
@@ -22,7 +22,7 @@ Exercise #
 
 will be rendered by
 
-~~~markdown
+~~~
 **Exercise 1**
 
 **Exercise 2**
@@ -30,7 +30,7 @@ will be rendered by
 
 The optional description will be rendered at the end of the paragraphs. Thus:
 
-~~~markdown
+~~~
 Exercise (This is the first exercise) #
 
 Exercise (This is the second exercise) #
@@ -38,7 +38,7 @@ Exercise (This is the second exercise) #
 
 will be rendered by
 
-~~~markdown
+~~~
 **Exercise 1** *(This is the first exercise)*
 
 **Exercise 2** *(This is the second exercise)*
@@ -67,7 +67,7 @@ The **sectioning** part is used to
 
 Thus, if you use the **visible-sectioning** part:
 
-~~~markdown
+~~~
 First section
 =============
 
@@ -85,7 +85,7 @@ Exercise #.#
 
 will be rendered by
 
-~~~markdown
+~~~
 First section
 =============
 
@@ -103,7 +103,7 @@ Second section
 
 Thus, if you use the **hidden-sectioning** part, the header numbers are not shown:
 
-~~~markdown
+~~~
 First section
 =============
 
@@ -121,7 +121,7 @@ Exercise _.#
 
 will be rendered by
 
-~~~markdown
+~~~
 First section
 =============
 
@@ -139,7 +139,7 @@ Second section
 
 If you use the **hidden-sectioning** part and the **visible-sectioning** part:
 
-~~~markdown
+~~~
 First section
 =============
 
@@ -177,7 +177,7 @@ Exercise _.#.#
 
 will be rendered as:
 
-~~~markdown
+~~~
 First section
 =============
 
@@ -217,7 +217,7 @@ For the examples given above, the real rendering is more complex. The paragraphs
 
 The last example is really rendered as:
 
-~~~markdown~~~
+~~~
 First section
 =============
 
