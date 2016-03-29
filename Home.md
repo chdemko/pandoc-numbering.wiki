@@ -329,10 +329,10 @@ In all cases, the `#` character is replaced by the numbering in the *title*.
 Example
 -------
 
-Demonstration: Using [pandoc-numbering-sample.md] as input gives output files in [pdf], [tex], [html], [epub], [md] and
+Demonstration: Using [pandoc-numbering-sample.txt] as input gives output files in [pdf], [tex], [html], [epub], [md] and
 other formats.
 
-[pandoc-numbering-sample.md]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.txt
+[pandoc-numbering-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.txt
 [pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.pdf
 [tex]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.tex
 [html]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.html
