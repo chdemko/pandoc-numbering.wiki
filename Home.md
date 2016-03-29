@@ -137,4 +137,80 @@ Second section
 **Exercise 2**
 ~~~
 
+If you use the **hidden-sectioning** part and the **visible-sectioning** part:
+
+~~~markdown
+First section
+=============
+
+First sub-section
+-----------------
+
+Exercise _.#.#
+
+Exercise _.#.#
+
+Second sub-section
+-----------------
+
+Exercise _.#.#
+
+Exercise _.#.#
+
+Second section
+==============
+
+First sub-section
+-----------------
+
+Exercise _.#.#
+
+Exercise _.#.#
+
+Second sub-section
+-----------------
+
+Exercise _.#.#
+
+Exercise _.#.#
+~~~
+
+will be rendered as:
+
+~~~markdown
+First section
+=============
+
+First sub-section
+-----------------
+
+**Exercise 1.1**
+
+**Exercise 1.2**
+
+Second sub-section
+------------------
+
+**Exercise 2.1**
+
+**Exercise 2.2**
+
+Second section
+==============
+
+First sub-section
+-----------------
+
+**Exercise 1.1**
+
+**Exercise 1.2**
+
+Second sub-section
+------------------
+
+**Exercise 2.1**
+
+**Exercise 2.2**
+~~~
+
 For the examples given above, the real rendering is more complex. The paragraphs are enclosed in a *HTML* `span`  tag whose identifier is constructed using the **category**, the **sectioning** and the **tag**.
