@@ -213,7 +213,7 @@ Second sub-section
 **Exercise 2.2**
 ~~~
 
-For the examples given above, the real rendering is more complex. The paragraphs are enclosed in a *HTML* `span`  tag whose identifier is constructed using the **category**, the **sectioning** and the **tag**.
+For the examples given above, the real rendering is more complex. The paragraphs are enclosed in a *HTML* `span`  tag whose identifier is constructed using the **category**, the **sectioning** and the **tag**. This can be used to cross-refer these numbered paragraphs. 
 
 The last example is really rendered as:
 
