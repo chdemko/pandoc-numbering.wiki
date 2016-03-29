@@ -264,7 +264,7 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
    - characters which are not a letter, a digit, a `_` character or a `-` character are replaced by a `-` character
    - all beginning characters which are not a letter are removed
    - all letters are converted to lowercase
-* If the optional **tag** is only composed of a name, the identifier of the `span` tag is constructed using the auto-identifier of the category and of a sequence of `_.` characters (whose length is equal to the length of the **sectionning** part) followed by the **name**
+* If the optional **tag** is only composed of a name, the identifier of the `span` tag is constructed using the auto-identifier of the **category** and of a sequence of `_.` characters (whose length is equal to the length of the **sectionning** part) followed by the **name**
 
     ~~~
     Section
@@ -287,3 +287,29 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
 
     <span id="exercise:_._.myid">**Exercise 1.1**</span>
     ~~~
+
+* If the optional **tag** is composed of a prefix and a name, the identifier of the `span` tag is set using the **tag** value.
+
+    ~~~
+    Section
+    =======
+    
+    Subsection
+    ----------
+    
+    Exercise _.#.#myprefix:myid
+    ~~~
+    
+    will be rendered as
+   
+    ~~~
+    Section
+    =======
+
+    Subsection
+    ----------
+
+    <span id="myprefix:myid">**Exercise 1.1**</span>
+    ~~~
+
+    
