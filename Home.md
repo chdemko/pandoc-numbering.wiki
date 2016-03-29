@@ -214,3 +214,41 @@ Second sub-section
 ~~~
 
 For the examples given above, the real rendering is more complex. The paragraphs are enclosed in a *HTML* `span`  tag whose identifier is constructed using the **category**, the **sectioning** and the **tag**.
+
+The last example is really rendered as:
+
+~~~markdown~~~
+First section
+=============
+
+First sub-section
+-----------------
+
+<span id="exercise:1.1.1">**Exercise 1.1**</span>
+
+<span id="exercise:1.1.2">**Exercise 1.2**</span>
+
+Second sub-section
+------------------
+
+<span id="exercise:1.2.1">**Exercise 2.1**</span>
+
+<span id="exercise:1.2.2">**Exercise 2.2**</span>
+
+Second section
+==============
+
+First sub-section
+-----------------
+
+<span id="exercise:2.1.1">**Exercise 1.1**</span>
+
+<span id="exercise:2.1.2">**Exercise 1.2**</span>
+
+Second sub-section
+------------------
+
+<span id="exercise:2.2.1">**Exercise 2.1**</span>
+
+<span id="exercise:2.2.2">**Exercise 2.2**</span>
+~~~
