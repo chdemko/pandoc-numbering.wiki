@@ -1,3 +1,6 @@
+Numbering
+---------
+
 Each paragraph ended by a **numbering-marker** will be numbered. The text preceding the **numbering-marker** is used as a **category** name. There can be an optional **description** enclosed in parentheses between the **category** and the **numbering-marker**.
 
 Thus the syntax for **automatic-numbering** is:
@@ -312,4 +315,7 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
     <span id="myprefix:myid">**Exercise 1.1**</span>
     ~~~
 
-    
+Referencing
+-----------
+
+
