@@ -8,9 +8,9 @@ where:
 
 * **category** is a significant text (i.e. `Exercise`)
 * **description** is a optional description text enclosed in parentheses (i.e. `(This is the first exercise)`)
-* **numbering-marker** is a special string mainly containing a `#` character preceded by a optional **sectioning** part and followed by an optional **tag** part (i.e. `#`)
+* **numbering-marker** is a special string mainly containing a `#` character (preceded by an optional **sectioning** part and followed by an optional **tag** part)
 
-When a new (**category**, **sectioning**) couple is parsed, a new counter is to 1. This counter is used to number this paragraph and all the paragraphs which use the same couple.
+When a new (**category**, **sectioning**) couple is parsed, a new counter is set to 1. This counter is used to number this paragraph and all the paragraphs which use the same couple.
 
 Thus:
 
@@ -44,12 +44,28 @@ will be rendered by
 **Exercise 2** *(This is the second exercise)*
 ~~~
 
-The optional *sectioning* part is composed by an optional sequence of `_.` characters (the **hidden-sectioning**) and by a sequence of `#.` characters (the **visible-sectioning**). The **sectioning** part is used to
+The syntax for a **numbering-marker** is:
+
+[[images/numbering-marker.png]]
+
+The optional **sectioning** part is composed of a **hidden-sectioning** part and of a **visible-sectioning** part.
+
+[[images/sectioning.png]]
+
+The **hidden-sectioning** part is composed of an optional sequence of `_.` characters
+
+[[images/hidden-sectioning.png]]
+
+The **visible-sectioning** part is composed of an optional sequence of `#.` characters.
+
+[[images/visible-sectioning.png]]
+
+The **sectioning** part is used to
 
 * reset the count number for a given **category** when the headers change.
 * number the paragraphs.
 
-Thus:
+Thus, if you use the **visible-sectioning** part:
 
 ~~~markdown
 First section
@@ -85,7 +101,7 @@ Second section
 **Exercise 2.2**
 ~~~
 
-If you use the **hidden-sectioning**, the header numbers are not shown. Thus:
+Thus, if you use the **hidden-sectioning** part, the header numbers are not shown:
 
 ~~~markdown
 First section
