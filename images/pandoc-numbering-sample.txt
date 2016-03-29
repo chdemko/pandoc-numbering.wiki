@@ -8,7 +8,7 @@ This is the first section
 Exercise #
 
 This is the first exercise. Have also a look at the
-[](#exercise:second).
+[](#exercise:second) and the exercise @exercise:last.
 
 > Theorem (Needed for the [second exercise](#exercise:second)) #.#first
 >
@@ -46,7 +46,7 @@ Example _.#
 
 This is the second example of the second section
 
-Exercise #
+Exercise #last
 
 This is the third exercise.
 
