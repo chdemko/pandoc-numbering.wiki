@@ -259,9 +259,31 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
 
 **name** and **prefix** are composed of a letter followed by any number of letter, digit, `_` and `-` characters.
 
-* If the optional **tag** is not present, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier and the full numbering of the paragraph (see preceding example):
+* If the optional **tag** is not present, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier and of the full numbering of the paragraph (see preceding example):
    - all accents are removed
    - characters which are not a letter, a digit, a `_` character or a `-` character are replaced by a `-` character
    - all beginning characters which are not a letter are removed
-   - all letters are conversed to lowercase
+   - all letters are converted to lowercase
+* If the optional **tag** is only composed of a name, the identifier of the `span` tag is constructed using the auto-identifier of the category and of a sequence of `_.` characters (whose length is equal to the length of the **sectionning** part) followed by the **name**
 
+    ~~~
+    Section
+    =======
+    
+    Subsection
+    ----------
+    
+    Exercise _.#.#myid
+    ~~~
+
+    will be rendered as
+   
+    ~~~
+    Section
+    =======
+
+    Subsection
+    ----------
+
+    <span id="exercise:_._.myid">**Exercise 1.1**</span>
+    ~~~
