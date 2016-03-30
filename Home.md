@@ -262,7 +262,7 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
 
 [[images/tag.png]]
 
-**name** and **prefix** are composed of a letter followed by any number of letter, digit and `-` characters.
+**name** and **prefix** are composed of a letter followed by any number of letter, digit, `.` and `-` characters.
 
 * If the optional **tag** is not present, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier followed by a `:` character and by the full numbering of the paragraph (see preceding example). For the auto-identifier conversion:
    - all accents are removed
