@@ -1,17 +1,15 @@
 automatic-numbering ::= category ("(" description ")")? numbering-marker
 
-numbering-marker::= sectioning? "#" tag?
+numbering-marker::= sectioning? "#" (prefix ":")? name?
 
 sectioning::= hidden-sectioning visible-sectioning
 
-hidden-sectioning::= "_."*
+hidden-sectioning::= "-."*
 
 visible-sectioning::= "#."*
-
-tag::= (prefix ":")? name
 
 prefix::= identifier
 
 name ::= identifier
 
-identifier ::= letter (letter | digit | "-" | "_")*
+identifier ::= letter (letter | digit | "-")*

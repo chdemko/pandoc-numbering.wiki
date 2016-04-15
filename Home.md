@@ -1,7 +1,9 @@
 Numbering
 ---------
 
-Each paragraph ended by a **numbering-marker** will be numbered. The text preceding the **numbering-marker** is used as a **category** name. There can be an optional **description** enclosed in parentheses between the **category** and the **numbering-marker**.
+Each paragraph ended by a **numbering-marker** will be numbered. The text preceding the **numbering-marker** can be used as a
+**category** name. There can be an optional **description** enclosed in parentheses between the **category** and the
+**numbering-marker**.
 
 Thus the syntax for **automatic-numbering** is:
 
@@ -11,9 +13,12 @@ where:
 
 * **category** is a significant text (i.e. `Exercise`)
 * **description** is a optional description text enclosed in parentheses (i.e. `(This is the first exercise)`)
-* **numbering-marker** is a special string mainly containing a `#` character (preceded by an optional **sectioning** part and followed by an optional **tag** part)
+* **numbering-marker** is a special string mainly containing a `#` character (preceded by an optional **sectioning** part and
+  followed by an optional **prefix** part and an optional **name** part). If there is a **prefix** part, the **category** is set to
+  that **prefix** part.
 
-When a new (**category**, **sectioning**) couple is parsed, a new counter is set to 1. This counter is used to number this paragraph and all the paragraphs which use the same couple.
+When a new (**category**, **sectioning**) couple is parsed, a new counter is set to 1. This counter is used to number this paragraph
+and all the paragraphs which use the same couple.
 
 Thus:
 
@@ -31,7 +36,7 @@ will be rendered as
 **Exercise 2**
 ~~~
 
-The optional description will be rendered at the end of the paragraphs. Thus:
+The optional description will be rendered at the end of the paragraph. Thus:
 
 ~~~
 Exercise (This is the first exercise) #
@@ -55,7 +60,7 @@ The optional **sectioning** part is composed of a **hidden-sectioning** part and
 
 [[images/sectioning.png]]
 
-The **hidden-sectioning** part is composed of an optional sequence of `_.` characters
+The **hidden-sectioning** part is composed of an optional sequence of `-.` characters
 
 [[images/hidden-sectioning.png]]
 
@@ -110,16 +115,16 @@ If you use the **hidden-sectioning** part, the header numbers are not shown. Thu
 First section
 =============
 
-Exercise _.#
+Exercise -.#
 
-Exercise _.#
+Exercise -.#
 
 Second section
 ==============
 
-Exercise _.#
+Exercise -.#
 
-Exercise _.#
+Exercise -.#
 ~~~
 
 will be rendered as
@@ -140,7 +145,7 @@ Second section
 **Exercise 2**
 ~~~
 
-Note that the second section has reset the exercises' numbering that use the `_.` sectioning part.
+Note that the second section has reset the exercises' numbering that use the `-.` sectioning part.
 
 If you use the **hidden-sectioning** part and the **visible-sectioning** part:
 
@@ -151,16 +156,16 @@ First section
 First sub-section
 -----------------
 
-Exercise _.#.#
+Exercise -.#.#
 
-Exercise _.#.#
+Exercise -.#.#
 
 Second sub-section
 -----------------
 
-Exercise _.#.#
+Exercise -.#.#
 
-Exercise _.#.#
+Exercise -.#.#
 
 Second section
 ==============
@@ -168,16 +173,16 @@ Second section
 First sub-section
 -----------------
 
-Exercise _.#.#
+Exercise -.#.#
 
-Exercise _.#.#
+Exercise -.#.#
 
 Second sub-section
 -----------------
 
-Exercise _.#.#
+Exercise -.#.#
 
-Exercise _.#.#
+Exercise -.#.#
 ~~~
 
 will be rendered as:
@@ -218,7 +223,9 @@ Second sub-section
 **Exercise 2.2**
 ~~~
 
-For the examples given above, the real rendering is more complex. The paragraphs are enclosed in a *HTML* `span` tag whose identifier is constructed using the **category**, the **sectioning** and the **tag**. This can be used to cross-refer these numbered paragraphs. 
+For the examples given above, the real rendering is more complex. The paragraphs are enclosed in a *HTML* `span` tag whose
+identifier is constructed using the **category**, the **sectioning**, the **prefix** and the **name**. This can be used to
+cross-refer these numbered paragraphs.
 
 The last example is really rendered as:
 
@@ -258,31 +265,72 @@ Second sub-section
 <span id="exercise:2.2.2">**Exercise 2.2**</span>
 ~~~
 
-The optional **tag** part is composed of an optional **prefix** (followed by a `:` character) and of a **name** part:
+The **prefix** and **name** parts are composed of a letter followed by any number of letter, digit, `.` and `-` characters.
 
-[[images/tag.png]]
-
-**name** and **prefix** are composed of a letter followed by any number of letter, digit, `.` and `-` characters.
-
-* If the optional **tag** is not present, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier followed by a `:` character and by the full numbering of the paragraph (see preceding example). For the auto-identifier conversion:
-   - all accents are removed
-   - characters which are not a letter, a digit or a `-` character are replaced by a `-` character
-   - all beginning characters which are not a letter are removed
-   - all letters are converted to lowercase
-* If the optional **tag** is only composed of a **name**, the identifier of the `span` tag is constructed using the auto-identifier of the **category** followed by a `:` character and by the **name**
+* If the optional **prefix** and **name** parts are present, the identifier of the `span` tag is set using the **prefix** and **name** parts.
 
     ~~~
     Section
     =======
-    
+
     Subsection
     ----------
-    
-    Exercise _.#.#myid
+
+    Exercise -.#.#myprefix:myid
     ~~~
 
     will be rendered as
-   
+
+    ~~~
+    Section
+    =======
+
+    Subsection
+    ----------
+
+    <span id="myprefix:myid">**Exercise 1.1**</span>
+    ~~~
+
+* If the optional **prefix** part is present without the **name** part, the identifier of the `span` tag is set using the **prefix**
+  part followed by the full numbering of the paragraph.
+
+    ~~~
+    Section
+    =======
+
+    Subsection
+    ----------
+
+    Exercise -.#.#myprefix:
+    ~~~
+
+    will be rendered as
+
+    ~~~
+	Section
+	=======
+
+	Subsection
+	----------
+
+	<span id="myprefix:1.1.1">**Exercise 1.1**</span>
+    ~~~
+
+* If the optional **name** part is present without the **prefix** part, the identifier of the `span` tag is constructed using the
+  auto-identifier of the **category** followed by a `:` character and by the **name** part
+
+    ~~~
+    Section
+    =======
+
+    Subsection
+    ----------
+
+    Exercise -.#.#myid
+    ~~~
+
+    will be rendered as
+
     ~~~
     Section
     =======
@@ -293,29 +341,45 @@ The optional **tag** part is composed of an optional **prefix** (followed by a `
     <span id="exercise:myid">**Exercise 1.1**</span>
     ~~~
 
-* If the optional **tag** is composed of a **prefix** and a **name**, the identifier of the `span` tag is set using the **tag** value.
+* If there is no **name** and **prefix** parts, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier followed by a `:` character and by the full numbering of the paragraph (see preceding example). For the auto-identifier conversion:
+   - all accents are removed
+   - characters which are not a letter, a digit or a `-` character are replaced by a `-` character
+   - all beginning characters which are not a letter are removed
+   - all letters are converted to lowercase
+
+Default **sectioning**
+----------------------
+
+If the **sectioning** part is empty, it is possible to use a default sectioning defined in the meta-data block using the `categories`
+key:
 
     ~~~
+	---
+	pandoc-numbering:
+	  categories:
+		exercise: -.#.
+	---
+
     Section
     =======
-    
-    Subsection
-    ----------
-    
-    Exercise _.#.#myprefix:myid
-    ~~~
-    
-    will be rendered as
-   
-    ~~~
-    Section
-    =======
 
     Subsection
     ----------
 
-    <span id="myprefix:myid">**Exercise 1.1**</span>
+    Exercise #
     ~~~
+
+	will be rendered as
+
+	~~~
+	Section
+	=======
+
+	Subsection
+	----------
+
+	<span id="exercise:1.1.1">**Exercise 1.1**</span>
+	~~~
 
 Referencing
 -----------
