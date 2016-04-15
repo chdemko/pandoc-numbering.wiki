@@ -307,13 +307,13 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
     will be rendered as
 
     ~~~
-	Section
-	=======
+    Section
+    =======
 
-	Subsection
-	----------
+    Subsection
+    ----------
 
-	<span id="myprefix:1.1.1">**Exercise 1.1**</span>
+    <span id="myprefix:1.1.1">**Exercise 1.1**</span>
     ~~~
 
 * If the optional **name** part is present without the **prefix** part, the identifier of the `span` tag is constructed using the
@@ -350,36 +350,35 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 Default **sectioning**
 ----------------------
 
-If the **sectioning** part is empty, it is possible to use a default sectioning defined in the meta-data block using the `categories`
+If the **sectioning** part is empty, it is possible to use a default **sectioning** part defined in the meta-data block using the `sectioning`
 key:
 
     ~~~
-	---
-	pandoc-numbering:
-	  categories:
-		exercise: -.#.
-	---
-
+    ---
+    pandoc-numbering:
+      sectioning:
+        ex: -.#.
+    ---
     Section
     =======
 
     Subsection
     ----------
 
-    Exercise #
+    Exercise #ex:
     ~~~
 
-	will be rendered as
+    will be rendered as
 
-	~~~
-	Section
-	=======
+    ~~~
+    Section
+    =======
 
-	Subsection
-	----------
+    Subsection
+    ----------
 
-	<span id="exercise:1.1.1">**Exercise 1.1**</span>
-	~~~
+    <span id="ex:1.1.1">**Exercise 1.1**</span>
+    ~~~
 
 Referencing
 -----------
