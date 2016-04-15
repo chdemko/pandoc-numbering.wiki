@@ -64,7 +64,7 @@ The **hidden-sectioning** part is composed of an optional sequence of `-.` chara
 
 [[images/hidden-sectioning.png]]
 
-The **visible-sectioning** part is composed of an optional sequence of `#.` characters.
+The **visible-sectioning** part is composed of an optional sequence of `+.` characters.
 
 [[images/visible-sectioning.png]]
 
@@ -79,16 +79,16 @@ Thus, if you use the **visible-sectioning** part:
 First section
 =============
 
-Exercise #.#
+Exercise +.#
 
-Exercise #.#
+Exercise +.#
 
 Second section
 ==============
 
-Exercise #.#
+Exercise +.#
 
-Exercise #.#
+Exercise +.#
 ~~~
 
 will be rendered as
@@ -156,16 +156,16 @@ First section
 First sub-section
 -----------------
 
-Exercise -.#.#
+Exercise -.+.#
 
-Exercise -.#.#
+Exercise -.+.#
 
 Second sub-section
 -----------------
 
-Exercise -.#.#
+Exercise -.+.#
 
-Exercise -.#.#
+Exercise -.+.#
 
 Second section
 ==============
@@ -173,16 +173,16 @@ Second section
 First sub-section
 -----------------
 
-Exercise -.#.#
+Exercise -.+.#
 
-Exercise -.#.#
+Exercise -.+.#
 
 Second sub-section
 -----------------
 
-Exercise -.#.#
+Exercise -.+.#
 
-Exercise -.#.#
+Exercise -.+.#
 ~~~
 
 will be rendered as:
@@ -276,7 +276,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
     Subsection
     ----------
 
-    Exercise -.#.#myprefix:myid
+    Exercise -.+.#myprefix:myid
     ~~~
 
     will be rendered as
@@ -301,7 +301,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
     Subsection
     ----------
 
-    Exercise -.#.#myprefix:
+    Exercise -.+.#myprefix:
     ~~~
 
     will be rendered as
@@ -326,7 +326,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
     Subsection
     ----------
 
-    Exercise -.#.#myid
+    Exercise -.+.#myid
     ~~~
 
     will be rendered as
@@ -357,7 +357,7 @@ key:
     ---
     pandoc-numbering:
       sectioning:
-        ex: -.#.
+        ex: -.+.
     ---
     Section
     =======

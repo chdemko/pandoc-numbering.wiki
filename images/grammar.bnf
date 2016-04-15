@@ -6,7 +6,7 @@ sectioning::= hidden-sectioning visible-sectioning
 
 hidden-sectioning::= "-."*
 
-visible-sectioning::= "#."*
+visible-sectioning::= "+."*
 
 prefix::= identifier
 
