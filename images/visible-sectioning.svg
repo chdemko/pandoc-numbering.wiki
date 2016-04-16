@@ -32,7 +32,7 @@
          <polygon points="17 51 9 47 9 55"/>
          <rect x="51" y="3" width="34" height="32" rx="10"/>
          <rect x="49" y="1" width="34" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="59" y="21">#.</text>
+         <text class="terminal" x="59" y="21">+.</text>
          <svg:path xmlns:svg="http://www.w3.org/2000/svg" class="line" d="m17 51 h2 m20 0 h10 m0 0 h44 m-74 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -14 q0 -10 10 -10 m54 34 l20 0 m-20 0 q10 0 10 -10 l0 -14 q0 -10 -10 -10 m-54 0 h10 m34 0 h10 m23 34 h-3"/>
          <polygon points="123 51 131 47 131 55"/>
          <polygon points="123 51 115 47 115 55"/>

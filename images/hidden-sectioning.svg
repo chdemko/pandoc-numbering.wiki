@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="130" height="56">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="56">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -30,10 +30,10 @@
          </defs>
          <polygon points="9 51 1 47 1 55"/>
          <polygon points="17 51 9 47 9 55"/>
-         <rect x="51" y="3" width="32" height="32" rx="10"/>
-         <rect x="49" y="1" width="32" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="59" y="21">_.</text>
-         <svg:path xmlns:svg="http://www.w3.org/2000/svg" class="line" d="m17 51 h2 m20 0 h10 m0 0 h42 m-72 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -14 q0 -10 10 -10 m52 34 l20 0 m-20 0 q10 0 10 -10 l0 -14 q0 -10 -10 -10 m-52 0 h10 m32 0 h10 m23 34 h-3"/>
-         <polygon points="121 51 129 47 129 55"/>
-         <polygon points="121 51 113 47 113 55"/>
+         <rect x="51" y="3" width="30" height="32" rx="10"/>
+         <rect x="49" y="1" width="30" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="59" y="21">-.</text>
+         <svg:path xmlns:svg="http://www.w3.org/2000/svg" class="line" d="m17 51 h2 m20 0 h10 m0 0 h40 m-70 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -14 q0 -10 10 -10 m50 34 l20 0 m-20 0 q10 0 10 -10 l0 -14 q0 -10 -10 -10 m-50 0 h10 m30 0 h10 m23 34 h-3"/>
+         <polygon points="119 51 127 47 127 55"/>
+         <polygon points="119 51 111 47 111 55"/>
       </svg>
