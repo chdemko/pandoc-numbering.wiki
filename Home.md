@@ -353,32 +353,32 @@ Default **sectioning**
 If the **sectioning** part is empty, it is possible to use a default **sectioning** part defined in the meta-data block using the `sectioning`
 key:
 
-    ~~~
-    ---
-    pandoc-numbering:
-      sectioning:
-        ex: -.+.
-    ---
-    Section
-    =======
+~~~
+---
+pandoc-numbering:
+  sectioning:
+    ex: -.+.
+---
+Section
+=======
 
-    Subsection
-    ----------
+Subsection
+----------
 
-    Exercise #ex:
-    ~~~
+Exercise #ex:
+~~~
 
-    will be rendered as
+will be rendered as
 
-    ~~~
-    Section
-    =======
+~~~
+Section
+=======
 
-    Subsection
-    ----------
+Subsection
+----------
 
-    <span id="ex:1.1.1">**Exercise 1.1**</span>
-    ~~~
+<span id="ex:1.1.1">**Exercise 1.1**</span>
+~~~
 
 Referencing
 -----------
