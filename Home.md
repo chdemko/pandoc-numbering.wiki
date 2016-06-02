@@ -296,7 +296,8 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
   Subsection
   ----------
 
-  <span id="myprefix:myid" class="pandoc-numbering-text myprefix">**Exercise 1.1**</span>
+  <span id="myprefix:myid" class="pandoc-numbering-text myprefix">**Exercise
+  1.1**</span>
   ~~~
 
 * If the optional **prefix** part is present without the **name** part, the identifier of the `span` tag is set using the **prefix**
