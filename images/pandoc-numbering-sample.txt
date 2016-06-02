@@ -4,9 +4,16 @@ author:
 date: '04/11/2015'
 title: Sample use of automatic numbering
 pandoc-numbering:
-  sectioning:
-    theorem: +.
-  cite-shortcut: true
+  - category: theorem
+    sectioning: +.
+    cite-shortcut: true
+    listing: List of theorems
+  - category: example
+    listing: List of examples
+    cite-shortcut: true
+  - category: exercise
+    listing: List of exercises
+    cite-shortcut: true
 ---
 
 
@@ -25,7 +32,7 @@ This is the first exercise. Have also a look at the
 
 Exercise (This is the second exercise) #exercise:second
 
-Use [*theorem #*](#theorem:first)
+Use [*#d #g*](#theorem:first)
 
 Example -.#
 

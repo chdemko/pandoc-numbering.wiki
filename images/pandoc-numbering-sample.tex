@@ -55,16 +55,32 @@
 \begin{document}
 \maketitle
 
+\section*{List of theorems}
+\addcontentsline{toc}{section}{List of theorems}
+
+\hypersetup{linkcolor=black}\makeatletter\newcommand*\l@theorem{\@dottedtocline{1}{1.5em}{2.3em}}\@starttoc{theorem}\makeatother
+
+\section*{List of examples}
+\addcontentsline{toc}{section}{List of examples}
+
+\hypersetup{linkcolor=black}\makeatletter\newcommand*\l@example{\@dottedtocline{1}{1.5em}{2.3em}}\@starttoc{example}\makeatother
+
+\section*{List of exercises}
+\addcontentsline{toc}{section}{List of exercises}
+
+\hypersetup{linkcolor=black}\makeatletter\newcommand*\l@exercise{\@dottedtocline{1}{1.5em}{2.3em}}\@starttoc{exercise}\makeatother
+
 \section{This is the first section}\label{this-is-the-first-section}
 
-\phantomsection\protect\hypertarget{exercise:1}{}{\textbf{Exercise 1}}
+\phantomsection\addcontentsline{exercise}{exercise}{\protect\numberline {1}{\ignorespaces Exercise}}\protect\hypertarget{exercise:1}{}{\textbf{Exercise
+1}}
 
 This is the first exercise. Have also a look at the
 \protect\hyperlink{exercise:second}{Exercise 2} and the exercise
 \protect\hyperlink{exercise:last}{3}.
 
 \begin{quote}
-\phantomsection\protect\hypertarget{theorem:first}{}{\textbf{Theorem
+\phantomsection\addcontentsline{theorem}{theorem}{\protect\numberline {1.1}{\ignorespaces Needed for the second exercise}}\protect\hypertarget{theorem:first}{}{\textbf{Theorem
 1.1} \emph{(Needed for the \protect\hyperlink{exercise:second}{second
 exercise})}}
 
@@ -72,43 +88,49 @@ This is a the first theorem. Look at the
 \protect\hyperlink{exercise:second}{exercise}.
 \end{quote}
 
-\phantomsection\protect\hypertarget{exercise:second}{}{\textbf{Exercise
+\phantomsection\addcontentsline{exercise}{exercise}{\protect\numberline {2}{\ignorespaces This is the second exercise}}\protect\hypertarget{exercise:second}{}{\textbf{Exercise
 2} \emph{(This is the second exercise)}}
 
 Use \protect\hyperlink{theorem:first}{\emph{theorem 1.1}}
 
-\phantomsection\protect\hypertarget{example:1.1}{}{\textbf{Example 1}}
+\phantomsection\addcontentsline{example}{example}{\protect\numberline {1.1}{\ignorespaces Example}}\protect\hypertarget{example:1.1}{}{\textbf{Example
+1}}
 
 This is the first example of the first section
 
-\phantomsection\protect\hypertarget{example:1.2}{}{\textbf{Example 2}}
+\phantomsection\addcontentsline{example}{example}{\protect\numberline {1.2}{\ignorespaces Example}}\protect\hypertarget{example:1.2}{}{\textbf{Example
+2}}
 
 This is the second example of the first section
 
 \section{This is the second section}\label{this-is-the-second-section}
 
-\phantomsection\protect\hypertarget{example:2.1}{}{\textbf{Example 1}}
+\phantomsection\addcontentsline{example}{example}{\protect\numberline {2.1}{\ignorespaces Example}}\protect\hypertarget{example:2.1}{}{\textbf{Example
+1}}
 
 This is the first example of the second section
 
 \begin{quote}
-\phantomsection\protect\hypertarget{theorem:2.1}{}{\textbf{Theorem 2.1}}
+\phantomsection\addcontentsline{theorem}{theorem}{\protect\numberline {2.1}{\ignorespaces Theorem}}\protect\hypertarget{theorem:2.1}{}{\textbf{Theorem
+2.1}}
 
 Another theorem. Can be useful in
 \protect\hyperlink{exercise:1}{Exercise 1}
 \end{quote}
 
 \begin{quote}
-\phantomsection\protect\hypertarget{theorem:2.2}{}{\textbf{Theorem 2.2}}
+\phantomsection\addcontentsline{theorem}{theorem}{\protect\numberline {2.2}{\ignorespaces Theorem}}\protect\hypertarget{theorem:2.2}{}{\textbf{Theorem
+2.2}}
 
 A last theorem.
 \end{quote}
 
-\phantomsection\protect\hypertarget{example:2.2}{}{\textbf{Example 2}}
+\phantomsection\addcontentsline{example}{example}{\protect\numberline {2.2}{\ignorespaces Example}}\protect\hypertarget{example:2.2}{}{\textbf{Example
+2}}
 
 This is the second example of the second section
 
-\phantomsection\protect\hypertarget{exercise:last}{}{\textbf{Exercise
+\phantomsection\addcontentsline{exercise}{exercise}{\protect\numberline {3}{\ignorespaces Exercise}}\protect\hypertarget{exercise:last}{}{\textbf{Exercise
 3}}
 
 This is the third exercise.

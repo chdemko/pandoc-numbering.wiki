@@ -236,16 +236,16 @@ First section
 First sub-section
 -----------------
 
-<span id="exercise:1.1.1">**Exercise 1.1**</span>
+<span id="exercise:1.1.1" class="pandoc-numbering-text exercise">**Exercise 1.1**</span>
 
-<span id="exercise:1.1.2">**Exercise 1.2**</span>
+<span id="exercise:1.1.2" class="pandoc-numbering-text exercise">**Exercise 1.2**</span>
 
 Second sub-section
 ------------------
 
-<span id="exercise:1.2.1">**Exercise 2.1**</span>
+<span id="exercise:1.2.1" class="pandoc-numbering-text exercise">**Exercise 2.1**</span>
 
-<span id="exercise:1.2.2">**Exercise 2.2**</span>
+<span id="exercise:1.2.2" class="pandoc-numbering-text exercise">**Exercise 2.2**</span>
 
 Second section
 ==============
@@ -253,16 +253,16 @@ Second section
 First sub-section
 -----------------
 
-<span id="exercise:2.1.1">**Exercise 1.1**</span>
+<span id="exercise:2.1.1" class="pandoc-numbering-text exercise">**Exercise 1.1**</span>
 
-<span id="exercise:2.1.2">**Exercise 1.2**</span>
+<span id="exercise:2.1.2" class="pandoc-numbering-text exercise">**Exercise 1.2**</span>
 
 Second sub-section
 ------------------
 
-<span id="exercise:2.2.1">**Exercise 2.1**</span>
+<span id="exercise:2.2.1" class="pandoc-numbering-text exercise">**Exercise 2.1**</span>
 
-<span id="exercise:2.2.2">**Exercise 2.2**</span>
+<span id="exercise:2.2.2" class="pandoc-numbering-text exercise">**Exercise 2.2**</span>
 ~~~
 
 The **prefix** and **name** parts are composed of a letter followed by any number of letter, digit, `.` and `-` characters.
@@ -288,7 +288,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
     Subsection
     ----------
 
-    <span id="myprefix:myid">**Exercise 1.1**</span>
+    <span id="myprefix:myid" class="pandoc-numbering-text myprefix">**Exercise 1.1**</span>
     ~~~
 
 * If the optional **prefix** part is present without the **name** part, the identifier of the `span` tag is set using the **prefix**
@@ -313,7 +313,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
     Subsection
     ----------
 
-    <span id="myprefix:1.1.1">**Exercise 1.1**</span>
+    <span id="myprefix:1.1.1" class="pandoc-numbering-text myprefix">**Exercise 1.1**</span>
     ~~~
 
 * If the optional **name** part is present without the **prefix** part, the identifier of the `span` tag is constructed using the
@@ -338,7 +338,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
     Subsection
     ----------
 
-    <span id="exercise:myid">**Exercise 1.1**</span>
+    <span id="exercise:myid" class="pandoc-numbering-text exercise">**Exercise 1.1**</span>
     ~~~
 
 * If there is no **name** and **prefix** parts, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier followed by a `:` character and by the full numbering of the paragraph (see preceding example). For the auto-identifier conversion:
@@ -356,8 +356,8 @@ key:
 ~~~
 ---
 pandoc-numbering:
-  sectioning:
-    ex: -.+.
+  - category: ex
+    sectioning: -.+.
 ---
 Section
 =======
@@ -377,7 +377,7 @@ Section
 Subsection
 ----------
 
-<span id="ex:1.1.1">**Exercise 1.1**</span>
+<span id="ex:1.1.1" class="pandoc-numbering-text ex">**Exercise 1.1**</span>
 ~~~
 
 Referencing
