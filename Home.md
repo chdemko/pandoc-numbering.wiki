@@ -387,7 +387,8 @@ Section
 Subsection
 ----------
 
-<span id="ex:1.1.1" class="pandoc-numbering-text ex">**Exercise 1.1**</span>
+<span id="ex:1.1.1" class="pandoc-numbering-text ex">**Exercise
+1.1**</span>
 ~~~
 
 Referencing
