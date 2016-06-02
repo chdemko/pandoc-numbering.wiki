@@ -302,52 +302,54 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 * If the optional **prefix** part is present without the **name** part, the identifier of the `span` tag is set using the **prefix**
   part followed by the full numbering of the paragraph.
 
-    ~~~
-    Section
-    =======
+  ~~~
+  Section
+  =======
 
-    Subsection
-    ----------
+  Subsection
+  ----------
 
-    Exercise -.+.#myprefix:
-    ~~~
+  Exercise -.+.#myprefix:
+  ~~~
 
-    will be rendered as
+  will be rendered as
 
-    ~~~
-    Section
-    =======
+  ~~~
+  Section
+  =======
 
-    Subsection
-    ----------
+  Subsection
+  ----------
 
-    <span id="myprefix:1.1.1" class="pandoc-numbering-text myprefix">**Exercise 1.1**</span>
-    ~~~
+  <span id="myprefix:1.1.1" class="pandoc-numbering-text myprefix">**Exercise
+  1.1**</span>
+  ~~~
 
 * If the optional **name** part is present without the **prefix** part, the identifier of the `span` tag is constructed using the
   auto-identifier of the **category** followed by a `:` character and by the **name** part
 
-    ~~~
-    Section
-    =======
+  ~~~
+  Section
+  =======
 
-    Subsection
-    ----------
+  Subsection
+  ----------
 
-    Exercise -.+.#myid
-    ~~~
+  Exercise -.+.#myid
+  ~~~
 
-    will be rendered as
+  will be rendered as
 
-    ~~~
-    Section
-    =======
+  ~~~
+  Section
+  =======
 
-    Subsection
-    ----------
+  Subsection
+  ----------
 
-    <span id="exercise:myid" class="pandoc-numbering-text exercise">**Exercise 1.1**</span>
-    ~~~
+  <span id="exercise:myid" class="pandoc-numbering-text exercise">**Exercise
+  1.1**</span>
+  ~~~
 
 * If there is no **name** and **prefix** parts, the identifier of the `span` tag is constructed using the conversion of the **category** into an auto-identifier followed by a `:` character and by the full numbering of the paragraph (see preceding example). For the auto-identifier conversion:
    - all accents are removed
