@@ -270,13 +270,13 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 * If the optional **prefix** and **name** parts are present, the identifier of the `span` tag is set using the **prefix** and **name** parts.
 
     ~~~
-    Section
-    =======
+Section
+=======
 
-    Subsection
-    ----------
+Subsection
+----------
 
-    Exercise -.+.#myprefix:myid
+Exercise -.+.#myprefix:myid
     ~~~
 
     will be rendered as
