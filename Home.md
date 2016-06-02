@@ -533,6 +533,61 @@ exercise</span><span class="local">1.2</span><span
 class="global">1.2</span><span class="section">1</span></span>
 ~~~
 
+Classes
+-------
+
+The classes add to the `span` tags can be changed using the `classes` keyword in the meta.
+
+~~~
+---
+pandoc-numbering:
+  - category: exercise
+    listing: List of exercises
+    format: false
+    classes: [my-class1, my-class2]
+    sectioning: +.
+---
+Section
+=======
+
+Exercise (The first exercise) #
+
+Exercise (The second exercise) #
+~~~
+
+wille be rendered as:
+
+~~~
+List of exercises {.unnumbered}
+=================
+
+-   [<span class="pandoc-numbering-toc my-class1 my-class2"><span
+    class="description">Exercise</span><span class="title">The first
+    exercise</span><span class="local">1.1</span><span
+    class="global">1.1</span><span
+    class="section">1</span></span>](#exercise:1.1)
+-   [<span class="pandoc-numbering-toc my-class1 my-class2"><span
+    class="description">Exercise</span><span class="title">The second
+    exercise</span><span class="local">1.2</span><span
+    class="global">1.2</span><span
+    class="section">1</span></span>](#exercise:1.2)
+
+Section
+=======
+
+<span id="exercise:1.1"
+class="pandoc-numbering-text my-class1 my-class2"><span
+class="description">Exercise</span><span class="title">The first
+exercise</span><span class="local">1.1</span><span
+class="global">1.1</span><span class="section">1</span></span>
+
+<span id="exercise:1.2"
+class="pandoc-numbering-text my-class1 my-class2"><span
+class="description">Exercise</span><span class="title">The second
+exercise</span><span class="local">1.2</span><span
+class="global">1.2</span><span class="section">1</span></span>
+~~~
+
 Example
 -------
 
