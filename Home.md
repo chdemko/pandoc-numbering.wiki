@@ -481,6 +481,58 @@ Exercise (The first exercise) #
 Exercise (The second exercise) #
 ~~~
 
+Unformatting
+------------
+
+It's possible to not format the output of the filter using `format` key in the metadata. In that case, you will have to write additional filter for the final formatting
+
+~~~
+---
+pandoc-numbering:
+  - category: exercise
+    listing: List of exercises
+    format: false
+    sectioning: +.
+---
+Section
+=======
+
+Exercise (The first exercise) #
+
+Exercise (The second exercise) #
+~~~
+
+will be rendered as:
+
+~~~
+List of exercises {.unnumbered}
+=================
+
+-   [<span class="pandoc-numbering-toc exercise"><span
+    class="description">Exercise</span><span class="title">The first
+    exercise</span><span class="local">1.1</span><span
+    class="global">1.1</span><span
+    class="section">1</span></span>](#exercise:1.1)
+-   [<span class="pandoc-numbering-toc exercise"><span
+    class="description">Exercise</span><span class="title">The second
+    exercise</span><span class="local">1.2</span><span
+    class="global">1.2</span><span
+    class="section">1</span></span>](#exercise:1.2)
+
+Section
+=======
+
+<span id="exercise:1.1" class="pandoc-numbering-text exercise"><span
+class="description">Exercise</span><span class="title">The first
+exercise</span><span class="local">1.1</span><span
+class="global">1.1</span><span class="section">1</span></span>
+
+<span id="exercise:1.2" class="pandoc-numbering-text exercise"><span
+class="description">Exercise</span><span class="title">The second
+exercise</span><span class="local">1.2</span><span
+class="global">1.2</span><span class="section">1</span></span>
+~~~
+
 Example
 -------
 
