@@ -236,16 +236,20 @@ First section
 First sub-section
 -----------------
 
-<span id="exercise:1.1.1" class="pandoc-numbering-text exercise">**Exercise 1.1**</span>
+<span id="exercise:1.1.1" class="pandoc-numbering-text exercise">**Exercise
+1.1**</span>
 
-<span id="exercise:1.1.2" class="pandoc-numbering-text exercise">**Exercise 1.2**</span>
+<span id="exercise:1.1.2" class="pandoc-numbering-text exercise">**Exercise
+1.2**</span>
 
 Second sub-section
 ------------------
 
-<span id="exercise:1.2.1" class="pandoc-numbering-text exercise">**Exercise 2.1**</span>
+<span id="exercise:1.2.1" class="pandoc-numbering-text exercise">**Exercise
+2.1**</span>
 
-<span id="exercise:1.2.2" class="pandoc-numbering-text exercise">**Exercise 2.2**</span>
+<span id="exercise:1.2.2" class="pandoc-numbering-text exercise">**Exercise
+2.2**</span>
 
 Second section
 ==============
@@ -253,16 +257,20 @@ Second section
 First sub-section
 -----------------
 
-<span id="exercise:2.1.1" class="pandoc-numbering-text exercise">**Exercise 1.1**</span>
+<span id="exercise:2.1.1" class="pandoc-numbering-text exercise">**Exercise
+1.1**</span>
 
-<span id="exercise:2.1.2" class="pandoc-numbering-text exercise">**Exercise 1.2**</span>
+<span id="exercise:2.1.2" class="pandoc-numbering-text exercise">**Exercise
+1.2**</span>
 
 Second sub-section
 ------------------
 
-<span id="exercise:2.2.1" class="pandoc-numbering-text exercise">**Exercise 2.1**</span>
+<span id="exercise:2.2.1" class="pandoc-numbering-text exercise">**Exercise
+2.1**</span>
 
-<span id="exercise:2.2.2" class="pandoc-numbering-text exercise">**Exercise 2.2**</span>
+<span id="exercise:2.2.2" class="pandoc-numbering-text exercise">**Exercise
+2.2**</span>
 ~~~
 
 The **prefix** and **name** parts are composed of a letter followed by any number of letter, digit, `.` and `-` characters.
