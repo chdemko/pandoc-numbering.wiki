@@ -465,8 +465,8 @@ List of exercises {.unnumbered}
 ~~~
 
 For controlling the format used in the pdf output, you can precise two things:
-* the tab before each entry
-* the space used by the numbering part
+* the tab before each entry (expressed in `em` LaTeX size)
+* the space used by the numbering part (expressed in `em` LaTeX size)
 
 ~~~
 ---
