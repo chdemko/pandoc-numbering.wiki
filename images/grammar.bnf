@@ -1,4 +1,4 @@
-automatic-numbering ::= category ("(" description ")")? numbering-marker
+automatic-numbering ::= description-category ("(" title ")")? numbering-marker
 
 numbering-marker::= sectioning? "#" (prefix ":")? name?
 
