@@ -11,7 +11,7 @@ Thus the syntax for **automatic-numbering** is:
 
 where:
 
-* **description** is a significant text (i.e. `Exercise`)
+* **description-category** is a significant text (i.e. `Exercise`)
 * **title** is a optional title text enclosed in parentheses (i.e. `(This is the first exercise)`)
 * **numbering-marker** is a special string mainly containing a `#` character (preceded by an optional **sectioning** part and
   followed by an optional **prefix** part and an optional **name** part). If there is a **prefix** part, the **category** is set to
