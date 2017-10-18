@@ -1,7 +1,7 @@
 Numbering
 ---------
 
-Each paragraph ended by a **numbering-marker** will be numbered. The **description** preceding the **numbering-marker** can be used as a
+Each paragraph or the first line of a description list ended by a **numbering-marker** will be numbered. The **description** preceding the **numbering-marker** can be used as a
 **category** name by converting it to an auto-identifier. There can be an optional **title** enclosed in parentheses between the **description** and the
 **numbering-marker**.
 
@@ -26,6 +26,7 @@ Thus:
 Exercise #
 
 Exercise #
+:   Text for the exercise
 ~~~
 
 will be rendered as
@@ -34,6 +35,7 @@ will be rendered as
 **Exercise 1**
 
 **Exercise 2**
+:   Text for the exercise
 ~~~
 
 The optional **title** will be rendered at the end of the paragraph. Thus:
