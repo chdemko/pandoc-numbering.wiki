@@ -37,19 +37,16 @@ Exercise (This is the second exercise) #exercise:second
 Use [*#d #g*](#theorem:first)
 
 Example -.#
-
-This is the first example of the first section
+ ~ This is the first example of the first section
 
 Example -.#
-
-This is the second example of the first section
+ ~ This is the second example of the first section
 
 This is the second section
 ==========================
 
 Example -.#
-
-This is the first example of the second section
+ ~ This is the first example of the second section
 
 > Theorem #
 >
@@ -60,8 +57,7 @@ This is the first example of the second section
 > A last theorem.
 
 Example -.#
-
-This is the second example of the second section
+ ~ This is the second example of the second section
 
 Exercise #last
 
