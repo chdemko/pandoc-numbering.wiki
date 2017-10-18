@@ -236,20 +236,16 @@ First section
 First sub-section
 -----------------
 
-<span id="exercise:1.1.1" class="pandoc-numbering-text exercise">**Exercise
-1.1**</span>
+[**Exercise 1.1**]{#exercise:1.1.1 .pandoc-numbering-text .exercise}
 
-<span id="exercise:1.1.2" class="pandoc-numbering-text exercise">**Exercise
-1.2**</span>
+[**Exercise 1.2**]{#exercise:1.1.2 .pandoc-numbering-text .exercise}
 
 Second sub-section
 ------------------
 
-<span id="exercise:1.2.1" class="pandoc-numbering-text exercise">**Exercise
-2.1**</span>
+[**Exercise 2.1**]{#exercise:1.2.1 .pandoc-numbering-text .exercise}
 
-<span id="exercise:1.2.2" class="pandoc-numbering-text exercise">**Exercise
-2.2**</span>
+[**Exercise 2.2**]{#exercise:1.2.2 .pandoc-numbering-text .exercise}
 
 Second section
 ==============
@@ -257,20 +253,16 @@ Second section
 First sub-section
 -----------------
 
-<span id="exercise:2.1.1" class="pandoc-numbering-text exercise">**Exercise
-1.1**</span>
+[**Exercise 1.1**]{#exercise:2.1.1 .pandoc-numbering-text .exercise}
 
-<span id="exercise:2.1.2" class="pandoc-numbering-text exercise">**Exercise
-1.2**</span>
+[**Exercise 1.2**]{#exercise:2.1.2 .pandoc-numbering-text .exercise}
 
 Second sub-section
 ------------------
 
-<span id="exercise:2.2.1" class="pandoc-numbering-text exercise">**Exercise
-2.1**</span>
+[**Exercise 2.1**]{#exercise:2.2.1 .pandoc-numbering-text .exercise}
 
-<span id="exercise:2.2.2" class="pandoc-numbering-text exercise">**Exercise
-2.2**</span>
+[**Exercise 2.2**]{#exercise:2.2.2 .pandoc-numbering-text .exercise}
 ~~~
 
 The **prefix** and **name** parts are composed of a letter followed by any number of letter, digit, `.` and `-` characters.
@@ -296,8 +288,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
   Subsection
   ----------
 
-  <span id="myprefix:myid" class="pandoc-numbering-text myprefix">**Exercise
-  1.1**</span>
+  [**Exercise 1.1**]{#myprefix:myid .pandoc-numbering-text .myprefix}
   ~~~
 
 * If the optional **prefix** part is present without the **name** part, the identifier of the `span` tag is set using the **prefix**
@@ -322,8 +313,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
   Subsection
   ----------
 
-  <span id="myprefix:1.1.1" class="pandoc-numbering-text myprefix">**Exercise
-  1.1**</span>
+  [**Exercise 1.1**]{#myprefix:1.1.1 .pandoc-numbering-text .myprefix}
   ~~~
 
 * If the optional **name** part is present without the **prefix** part, the identifier of the `span` tag is constructed using the
@@ -348,8 +338,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
   Subsection
   ----------
 
-  <span id="exercise:myid" class="pandoc-numbering-text exercise">**Exercise
-  1.1**</span>
+  [**Exercise 1.1**]{#exercise:myid .pandoc-numbering-text .exercise}
   ~~~
 
 * If there is no **name** and **prefix** parts, the identifier of the `span` tag is constructed using the conversion of the **description** into an auto-identifier (**category**) followed by a `:` character and by the full numbering of the paragraph (see preceding example). For the auto-identifier conversion:
@@ -388,8 +377,7 @@ Section
 Subsection
 ----------
 
-<span id="ex:1.1.1" class="pandoc-numbering-text ex">**Exercise
-1.1**</span>
+[**Exercise 1.1**]{#ex:1.1.1 .pandoc-numbering-text .ex}
 ~~~
 
 You can also use the `first` and `last` key (first section level to appear, last section level to appear):
@@ -457,11 +445,9 @@ List of exercises {.unnumbered}
 -   [1 The first exercise](#exercise:1)
 -   [2 The second exercise](#exercise:2)
 
-<span id="exercise:1" class="pandoc-numbering-text exercise">**Exercise
-1** *(The first exercise)*</span>
+[**Exercise 1** *(The first exercise)*]{#exercise:1 .pandoc-numbering-text .exercise}
 
-<span id="exercise:2" class="pandoc-numbering-text exercise">**Exercise
-2** *(The second exercise)*</span>
+[**Exercise 2** *(The second exercise)*]{#exercise:2 .pandoc-numbering-text .exercise}
 ~~~
 
 For controlling the format used in the pdf output, you can precise two things:
@@ -508,29 +494,19 @@ will be rendered as:
 List of exercises {.unnumbered}
 =================
 
--   [<span class="pandoc-numbering-toc exercise"><span
-    class="description">Exercise</span><span class="title">The first
-    exercise</span><span class="local">1.1</span><span
-    class="global">1.1</span><span
-    class="section">1</span></span>](#exercise:1.1)
--   [<span class="pandoc-numbering-toc exercise"><span
-    class="description">Exercise</span><span class="title">The second
-    exercise</span><span class="local">1.2</span><span
-    class="global">1.2</span><span
-    class="section">1</span></span>](#exercise:1.2)
+-   [[[Exercise]{.description}[The first
+    exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{.pandoc-numbering-toc
+    .exercise}](#exercise:1.1)
+-   [[[Exercise]{.description}[The second
+    exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{.pandoc-numbering-toc
+    .exercise}](#exercise:1.2)
 
 Section
 =======
 
-<span id="exercise:1.1" class="pandoc-numbering-text exercise"><span
-class="description">Exercise</span><span class="title">The first
-exercise</span><span class="local">1.1</span><span
-class="global">1.1</span><span class="section">1</span></span>
+[[Exercise]{.description}[The first exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{#exercise:1.1 .pandoc-numbering-text .exercise}
 
-<span id="exercise:1.2" class="pandoc-numbering-text exercise"><span
-class="description">Exercise</span><span class="title">The second
-exercise</span><span class="local">1.2</span><span
-class="global">1.2</span><span class="section">1</span></span>
+[[Exercise]{.description}[The second exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{#exercise:1.2 .pandoc-numbering-text .exercise}
 ~~~
 
 Classes
@@ -555,37 +531,21 @@ Exercise (The first exercise) #
 Exercise (The second exercise) #
 ~~~
 
-wille be rendered as:
+will be rendered as:
 
 ~~~
 List of exercises {.unnumbered}
 =================
 
--   [<span class="pandoc-numbering-toc my-class1 my-class2"><span
-    class="description">Exercise</span><span class="title">The first
-    exercise</span><span class="local">1.1</span><span
-    class="global">1.1</span><span
-    class="section">1</span></span>](#exercise:1.1)
--   [<span class="pandoc-numbering-toc my-class1 my-class2"><span
-    class="description">Exercise</span><span class="title">The second
-    exercise</span><span class="local">1.2</span><span
-    class="global">1.2</span><span
-    class="section">1</span></span>](#exercise:1.2)
+-   [[[Exercise]{.description}[The first exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{.pandoc-numbering-toc .my-class1 .my-class2}](#exercise:1.1)
+-   [[[Exercise]{.description}[The second exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{.pandoc-numbering-toc .my-class1 .my-class2}](#exercise:1.2)
 
 Section
 =======
 
-<span id="exercise:1.1"
-class="pandoc-numbering-text my-class1 my-class2"><span
-class="description">Exercise</span><span class="title">The first
-exercise</span><span class="local">1.1</span><span
-class="global">1.1</span><span class="section">1</span></span>
+[[Exercise]{.description}[The first exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{#exercise:1.1 .pandoc-numbering-text .my-class1 .my-class2}
 
-<span id="exercise:1.2"
-class="pandoc-numbering-text my-class1 my-class2"><span
-class="description">Exercise</span><span class="title">The second
-exercise</span><span class="local">1.2</span><span
-class="global">1.2</span><span class="section">1</span></span>
+[[Exercise]{.description}[The second exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{#exercise:1.2 .pandoc-numbering-text .my-class1 .my-class2}
 ~~~
 
 Example
