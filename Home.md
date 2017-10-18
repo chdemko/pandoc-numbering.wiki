@@ -447,9 +447,11 @@ List of exercises {.unnumbered}
 -   [1 The first exercise](#exercise:1)
 -   [2 The second exercise](#exercise:2)
 
-[**Exercise 1** *(The first exercise)*]{#exercise:1 .pandoc-numbering-text .exercise}
+[**Exercise 1** *(The first exercise)*]{#exercise:1
+.pandoc-numbering-text .exercise}
 
-[**Exercise 2** *(The second exercise)*]{#exercise:2 .pandoc-numbering-text .exercise}
+[**Exercise 2** *(The second exercise)*]{#exercise:2
+.pandoc-numbering-text .exercise}
 ~~~
 
 For controlling the format used in the pdf output, you can precise two things:
@@ -506,9 +508,13 @@ List of exercises {.unnumbered}
 Section
 =======
 
-[[Exercise]{.description}[The first exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{#exercise:1.1 .pandoc-numbering-text .exercise}
+[[Exercise]{.description}[The first
+exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{#exercise:1.1
+.pandoc-numbering-text .exercise}
 
-[[Exercise]{.description}[The second exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{#exercise:1.2 .pandoc-numbering-text .exercise}
+[[Exercise]{.description}[The second
+exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{#exercise:1.2
+.pandoc-numbering-text .exercise}
 ~~~
 
 Classes
@@ -539,15 +545,23 @@ will be rendered as:
 List of exercises {.unnumbered}
 =================
 
--   [[[Exercise]{.description}[The first exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{.pandoc-numbering-toc .my-class1 .my-class2}](#exercise:1.1)
--   [[[Exercise]{.description}[The second exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{.pandoc-numbering-toc .my-class1 .my-class2}](#exercise:1.2)
+-   [[[Exercise]{.description}[The first
+    exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{.pandoc-numbering-toc
+    .my-class1 .my-class2}](#exercise:1.1)
+-   [[[Exercise]{.description}[The second
+    exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{.pandoc-numbering-toc
+    .my-class1 .my-class2}](#exercise:1.2)
 
 Section
 =======
 
-[[Exercise]{.description}[The first exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{#exercise:1.1 .pandoc-numbering-text .my-class1 .my-class2}
+[[Exercise]{.description}[The first
+exercise]{.title}[1.1]{.local}[1.1]{.global}[1]{.section}]{#exercise:1.1
+.pandoc-numbering-text .my-class1 .my-class2}
 
-[[Exercise]{.description}[The second exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{#exercise:1.2 .pandoc-numbering-text .my-class1 .my-class2}
+[[Exercise]{.description}[The second
+exercise]{.title}[1.2]{.local}[1.2]{.global}[1]{.section}]{#exercise:1.2
+.pandoc-numbering-text .my-class1 .my-class2}
 ~~~
 
 Example
