@@ -427,9 +427,9 @@ Formatting
 
 Basically:
 
-* the text displayed for a new numbering is `**Category number** *(title)*` or `**Category number**` 
+* the text displayed for a new numbering is `**Category number** *(Title)*` or `**Category number**` 
 * the link displayed for an automatic reference is `Category number`
-* the entry in the table of contents is `Category` or `title`
+* the entry in the table of contents is `Category` or `Title`
 
 These behaviors can be changed by adding metadata for a given category.
 
