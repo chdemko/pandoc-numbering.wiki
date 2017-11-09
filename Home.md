@@ -442,10 +442,10 @@ These behaviors can be changed by adding metadata for a given category.
 
 
 By default these values are equal to
-* `text`: `'**%D** %n'`
-* `text-title`: `'**%D** *(%T)* %n'`
-* `link`: `'**%D** %n'`
-* `link-title`: `'**%D** %n'`
+* `text`: `'**%D %n**'`
+* `text-title`: `'**%D %n** *(%T)*'`
+* `link`: `'%D %n'`
+* `link-title`: `'%D %n'`
 * `toc`: `'%D'`
 * `toc-title`: `'%T'`
 
