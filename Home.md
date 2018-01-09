@@ -410,7 +410,7 @@ For controlling the format used in the pdf output, you can precise two things:
 ---
 pandoc-numbering:
   exercise:
-  	general:
+    general:
       listing-title: List of exercises
     latex:
       entry-space: 3
@@ -483,33 +483,6 @@ Use of cite shortcut notation
 
 If `cite-shortcut: True` is in the meta-data block, you can use the `@identifier` notation. It creates a link with default text and default caption.
 
-The default link text can be set using the metadata block either in the `latex` entry or in the `standard` entry for a given category (*markdown* can be used in these values):
-
-* `format-link-classic` is for defining the default link text when there **is no** title (`'%D %n'` by default);
-* `format-link-title` is for defining the default link text when there **is** a title (`'%D %n (%T)'` by default).
-
-The default caption text can be set using the metadata block either in the `latex` entry or in the `standard` entry for a given category:
-
-* `format-caption-classic` is for defining the default caption when there **is no** title (`'%D %n'` by default);
-* `format-caption-title` is for defining the default caption when there **is** a title (`'%D %n (%T)'` by default).
-
-~~~
----
-pandoc-numbering:
-  ex:
-    standard:
-      format-link-classic: '%D %n'
-      format-link-title: '%D %n (%T)'
-      format-caption-classic': '%D %n',
-      format-caption-title': '%D %n (%T)',
-    latex:
-      format-link-classic: '%D %n'
-      format-link-title: '%D %n (%T)'
-      format-caption-classic': '%D %n',
-      format-caption-title': '%D %n (%T)',
----
-~~~
-
 Formatting
 ----------
 
@@ -528,15 +501,24 @@ These behaviors can be changed by adding metadata for a given category.
 * `format-entry-classic` is for the entry displayed in the table of contents (you can use special characters `%D`, `%d`, `%s`, `%g`, `%n`, `#`) 
 * `format-entry-title` is for the entry displayed in the table of contents when a title is present (you can use special characters `%D`, `%d`, `%T`, `%t`, `%s`, `%g`, `%n`, `#`) 
 
-
 By default these values are equal to
 
-* `format-text-classic`: `'**%D %n**'`
-* `format-text-title`: `'**%D %n** *(%T)*'`
-* `format-link-classic`: `'%D %n'`
-* `format-link-title`: `'%D %n (%T)'`
-* `format-entry-classic`: `'%D %g'` (`'%D'` in LaTeX)
-* `format-entry-title`: `'%T'`
+~~~
+---
+pandoc-numbering:
+  ex:
+    standard:
+      format-link-classic: '%D %n'
+      format-link-title: '%D %n (%T)'
+      format-caption-classic': '%D %n',
+      format-caption-title': '%D %n (%T)',
+    latex:
+      format-link-classic: '%D %n'
+      format-link-title: '%D %n (%T)'
+      format-caption-classic': '%D %n',
+      format-caption-title': '%D %n (%T)',
+---
+~~~
 
 Classes
 -------
