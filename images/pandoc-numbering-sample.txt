@@ -1,27 +1,35 @@
 ---
 author:
 - 'Ch. Demko <chdemko@gmail.com>'
-date: '04/11/2015'
+date: '09/01/2018'
 title: Sample use of automatic numbering
 pandoc-numbering:
-  - category: theorem
-    text-title: '*%D #: %T*'
-    text: '*%D #*'
-    sectioning: +.
-    cite-shortcut: true
-    listing: List of theorems
-  - category: example
-    listing: List of examples
-    cite-shortcut: true
-  - category: exercise
-    link: '%d #'
-    link-title: '%d #'
-    toc: ''
-    toc-title: ''
-    listing: List of exercises
-    cite-shortcut: true
-    tab: 2
-    space: 3
+  theorem:
+    general:
+      sectioning-levels: +.
+      cite-shortcut: true
+      listing-title: List of theorems
+    standard:
+      format-text-classic: '*%D #*'
+      format-text-title: '*%D #: %T*'
+    latex:
+      format-text-classic: '*%D #*'
+      format-text-title: '*%D #: %T*'
+  example:
+    general:
+      listing-title: List of examples
+      cite-shortcut: true
+  exercise:
+    general:
+	  listing-title: List of exercises
+      cite-shortcut: true
+    latex:
+      format-link-classic: '%d #'
+      format-link-title: '%d #'
+      format-entry-classic: ''
+      format-entry-title: ''
+      entry-tab: 2
+      entry-space: 3
 ---
 
 
@@ -30,8 +38,8 @@ This is the first section
 
 Exercise #
 
-This is the first exercise. Have also a look at the [](#theorem:first), the
-[](#exercise:second) and the exercise @exercise:last.
+This is the first exercise. Have also a look at the @theorem:first, the
+@exercise:second and the @exercise:last.
 
 > Theorem (Needed for the [second exercise](#exercise:second)) #first
 >
