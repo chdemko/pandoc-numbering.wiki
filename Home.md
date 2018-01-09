@@ -572,8 +572,8 @@ Example
 Demonstration: Using [pandoc-numbering-sample.txt] as input gives output files in [pdf], [tex], [html], [epub] and other formats.
 
 [pandoc-numbering-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/version-2/pandoc-numbering-sample.txt
-[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/version-2/pandoc-numbering-sample.pdf
-[tex]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/version-2/pandoc-numbering-sample.tex
-[html]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/version-2/pandoc-numbering-sample.html
-[epub]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/version-2/pandoc-numbering-sample.epub
+[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.pdf
+[tex]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.tex
+[html]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.html
+[epub]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-numbering/images/pandoc-numbering-sample.epub
 
