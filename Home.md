@@ -22,7 +22,7 @@ and all the paragraphs which use the same couple.
 
 Thus:
 
-~~~
+~~~markdown
 Exercise #
 
 Exercise #
@@ -31,7 +31,7 @@ Exercise #
 
 will be rendered as
 
-~~~
+~~~markdown
 **Exercise 1**
 
 **Exercise 2**
@@ -40,7 +40,7 @@ will be rendered as
 
 The optional **title** will be rendered at the end of the paragraph. Thus:
 
-~~~
+~~~markdown
 Exercise (This is the first exercise) #
 
 Exercise (This is the second exercise) #
@@ -48,7 +48,7 @@ Exercise (This is the second exercise) #
 
 will be rendered as
 
-~~~
+~~~markdown
 **Exercise 1** *(This is the first exercise)*
 
 **Exercise 2** *(This is the second exercise)*
@@ -77,7 +77,7 @@ The **sectioning** part is used to
 
 Thus, if you use the **visible-sectioning** part:
 
-~~~
+~~~markdown
 First section
 =============
 
@@ -95,7 +95,7 @@ Exercise +.#
 
 will be rendered as
 
-~~~
+~~~markdown
 First section
 =============
 
@@ -113,7 +113,7 @@ Second section
 
 If you use the **hidden-sectioning** part, the header numbers are not shown. Thus:
 
-~~~
+~~~markdown
 First section
 =============
 
@@ -131,7 +131,7 @@ Exercise -.#
 
 will be rendered as
 
-~~~
+~~~markdown
 First section
 =============
 
@@ -151,7 +151,7 @@ Note that the second section has reset the exercises' numbering that use the `-.
 
 If you use the **hidden-sectioning** part and the **visible-sectioning** part:
 
-~~~
+~~~markdown
 First section
 =============
 
@@ -189,7 +189,7 @@ Exercise -.+.#
 
 will be rendered as:
 
-~~~
+~~~markdown
 First section
 =============
 
@@ -231,7 +231,7 @@ cross-refer these numbered paragraphs.
 
 The last example is really rendered as:
 
-~~~
+~~~markdown
 First section
 =============
 
@@ -271,7 +271,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 
 * If the optional **prefix** and **name** parts are present, the identifier of the `span` element is set using the **prefix** and **name** parts.
 
-  ~~~
+  ~~~markdown
   Section
   =======
 
@@ -283,7 +283,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 
   will be rendered as
 
-  ~~~
+  ~~~markdown
   Section
   =======
 
@@ -296,7 +296,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 * If the optional **prefix** part is present without the **name** part, the identifier of the `span` element is set using the **prefix**
   part followed by the full numbering of the paragraph.
 
-  ~~~
+  ~~~markdown
   Section
   =======
 
@@ -308,7 +308,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 
   will be rendered as
 
-  ~~~
+  ~~~markdown
   Section
   =======
 
@@ -321,7 +321,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 * If the optional **name** part is present without the **prefix** part, the identifier of the `span` element is constructed using the
   auto-identifier of the **category** followed by a `:` character and by the **name** part
 
-  ~~~
+  ~~~markdown
   Section
   =======
 
@@ -333,7 +333,7 @@ The **prefix** and **name** parts are composed of a letter followed by any numbe
 
   will be rendered as
 
-  ~~~
+  ~~~markdown
   Section
   =======
 
@@ -372,7 +372,7 @@ List of things
 
 If you want a listing of a particular category at the top of your document, you can add a `listing` entry in the metadata:
 
-~~~
+~~~markdown
 ---
 pandoc-numbering:
   exercise:
@@ -386,7 +386,7 @@ Exercise (The second exercise) #
 
 will be rendered as:
 
-~~~
+~~~markdown
 List of exercises {.pandoc-numbering-listing .exercise .unnumbered .unlisted}
 =================
 
@@ -406,7 +406,7 @@ For controlling the format used in the pdf output, you can precise two things:
 * the tab before each entry (expressed in `em` LaTeX size)
 * the space used by the numbering part (expressed in `em` LaTeX size)
 
-~~~
+~~~markdown
 ---
 pandoc-numbering:
   exercise:
@@ -427,7 +427,7 @@ Default **sectioning**
 If the **sectioning** part is empty, it is possible to use a default **sectioning** part defined in the meta-data block using the `sectioning-levels`
 key:
 
-~~~
+~~~markdown
 ---
 pandoc-numbering: 
   ex:
@@ -445,7 +445,7 @@ Exercise #ex:
 
 will be rendered as
 
-~~~
+~~~markdown
 Section
 =======
 
@@ -457,7 +457,7 @@ Subsection
 
 You can also use the `first-section-level` and `last-section-level` key (first section level to appear, last section level to appear):
 
-~~~
+~~~markdown
 ---
 pandoc-numbering: 
   ex:
@@ -468,7 +468,7 @@ pandoc-numbering:
 
 is equivalent to
 
-~~~
+~~~markdown
 ---
 pandoc-numbering:
   ex:
@@ -503,7 +503,7 @@ These behaviors can be changed by adding metadata for a given category.
 
 By default these values are equal to
 
-~~~
+~~~markdown
 ---
 pandoc-numbering:
   exercise:
@@ -529,7 +529,7 @@ Classes
 
 The classes added to the elements can be changed using the `classes` keyword in the meta.
 
-~~~
+~~~markdown
 ---
 pandoc-numbering:
   exercise:
@@ -550,7 +550,7 @@ See @exercise:1
 
 will be rendered as:
 
-~~~
+~~~markdown
 List of exercises {.pandoc-numbering-listing .my-class1 .my-class2 .unnumbered .unlisted}
 =================
 
