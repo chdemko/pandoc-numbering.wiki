@@ -481,7 +481,7 @@ pandoc-numbering:
 Use of cite shortcut notation
 -----------------------------
 
-If `cite-shortcut: True` is in the meta-data block for a given category in the `general` block, you can use the `@identifier` notation. It creates a link with default text and default caption.
+You can also use the `@identifier` notation. It creates a link with default text and default caption. If `cite-shortcut: False` is in the meta-data block for a given category, this feature is inactivated.
 
 Formatting
 ----------
@@ -534,7 +534,6 @@ The classes added to the elements can be changed using the `classes` keyword in 
 pandoc-numbering:
   exercise:
     general:
-      cite-shortcut: True
       listing-title: List of exercises
       classes: [my-class1, my-class2]
 ---
