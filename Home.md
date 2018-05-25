@@ -512,15 +512,15 @@ pandoc-numbering:
       format-text-title: '**%D %n** *(%T)*'
       format-link-classic: '%D %n'
       format-link-title: '%D %n (%T)'
-      format-caption-classic': '%D %n',
-      format-caption-title': '%D %n (%T)',
+      format-caption-classic: '%D %n'
+      format-caption-title': '%D %n (%T)'
     latex:
       format-text-classic: '**%D %n**'
       format-text-title: '**%D %n** *(%T)*'
       format-link-classic: '%D %n'
       format-link-title: '%D %n (%T)'
-      format-caption-classic': '%D %n',
-      format-caption-title': '%D %n (%T)',
+      format-caption-classic: '%D %n'
+      format-caption-title: '%D %n (%T)'
 ---
 ~~~
 
