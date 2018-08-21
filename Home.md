@@ -387,7 +387,7 @@ Exercise (The second exercise) #
 will be rendered as:
 
 ~~~markdown
-List of exercises {.pandoc-numbering-listing .exercise .unnumbered .unlisted}
+List of exercises {#list-of-exercises .pandoc-numbering-listing .exercise .unnumbered .unlisted}
 =================
 
 -   [[The first exercise]{.pandoc-numbering-entry
